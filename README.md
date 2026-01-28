@@ -248,3 +248,4 @@ This plugin is licensed under the GPLv2 or later.
 ## Support
 
 For bug reports and feature requests, please use the GitHub issues page.
+# WC-Cargo-Tracker-Pro

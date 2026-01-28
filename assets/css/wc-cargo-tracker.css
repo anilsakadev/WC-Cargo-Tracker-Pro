@@ -1,0 +1,22 @@
+/**
+ * WC Cargo Tracker Pro - Frontend Styles
+ */
+
+/* Minimal styling to ensure alignment if needed, relying mostly on WC classes */
+.wc-cargo-tracking-button {
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.wc-cargo-tracking-info {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+}
+
+.wc-cargo-tracking-info h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}

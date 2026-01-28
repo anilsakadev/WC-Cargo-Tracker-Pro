@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WC Cargo Tracker\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-10-27 10:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: wc-cargo-tracker\n"
+
+msgid "Kargo Takip Pro"
+msgstr ""
+
+msgid "Kargo Takip Ayarları"
+msgstr ""
+
+msgid "Kargo firmaları eklenti kütüphanesinden otomatik olarak listelenmektedir."
+msgstr ""
+
+msgid "SMS Entegrasyon Ayarları"
+msgstr ""
+
+msgid "Sipariş kargoya verildiğinde müşteriye SMS gönderin."
+msgstr ""
+
+msgid "SMS Aktif"
+msgstr ""
+
+msgid "SMS gönderimini etkinleştir"
+msgstr ""
+
+msgid "SMS Servis Sağlayıcı"
+msgstr ""
+
+msgid "Kullanıcı Adı / SID"
+msgstr ""
+
+msgid "Şifre / Auth Token"
+msgstr ""
+
+msgid "Başlık (Sender ID)"
+msgstr ""
+
+msgid "SMS başlığınız (Alfanümerik)"
+msgstr ""
+
+msgid "Mesaj Şablonu"
+msgstr ""
+
+msgid "Kullanılabilir değişkenler: {tracking_number}, {tracking_url}, {order_id}"
+msgstr ""
+
+msgid "Genel Ayarlar"
+msgstr ""
+
+msgid "Kargo Firmaları"
+msgstr ""
+
+msgid "SMS Ayarları"
+msgstr ""
+
+msgid "Toplu Yükleme"
+msgstr ""
+
+msgid "Ayarlar kaydedildi."
+msgstr ""
+
+msgid "Yeni Kargo Firması Ekle"
+msgstr ""
+
+msgid "Firma Adı"
+msgstr ""
+
+msgid "Takip URL"
+msgstr ""
+
+msgid "Lütfen takip numarası gelecek yere {tracking_number} yazın."
+msgstr ""
+
+msgid "Ekle"
+msgstr ""
+
+msgid "Firma"
+msgstr ""
+
+msgid "Takip URL Şablonu"
+msgstr ""
+
+msgid "İşlem"
+msgstr ""
+
+msgid "Varsayılan"
+msgstr ""
+
+msgid "Özel"
+msgstr ""
+
+msgid "Silmek istediğinize emin misiniz?"
+msgstr ""
+
+msgid "Sil"
+msgstr ""
+
+msgid "Kargo firması eklenti kütüphanesinden otomatik olarak listelenmektedir."
+msgstr ""
+
+msgid "Siparişiniz kargoya verildi. Takip kodu: {tracking_number} Link: {tracking_url}"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Kargo Takip Pro'ya Hoş Geldiniz! 🚀"
+msgstr ""
+
+msgid "Bu eklenti, açık kaynak felsefesiyle geliştirilmiş ücretsiz bir topluluk projesidir. Geri bildirimlerinizle büyüyoruz."
+msgstr ""
+
+msgid "Kargolanan Siparişler"
+msgstr ""
+
+msgid "Aktif Kargo Firması"
+msgstr ""
+
+msgid "SMS Entegrasyonu"
+msgstr ""
+
+msgid "Aktif"
+msgstr ""
+
+msgid "Devre Dışı"
+msgstr ""
+
+msgid "Son Kargolanan 5 Sipariş"
+msgstr ""
+
+msgid "Sipariş"
+msgstr ""
+
+msgid "Müşteri"
+msgstr ""
+
+msgid "Kargo Firması"
+msgstr ""
+
+msgid "Takip No"
+msgstr ""
+
+msgid "Tarih"
+msgstr ""
+
+msgid "Henüz kargolanan sipariş yok."
+msgstr ""
+
+msgid "Lütfen aşağıdaki formatta bir CSV dosyası yükleyin:"
+msgstr ""
+
+msgid "Örnek CSV Şablonu İndir"
+msgstr ""
+
+msgid "Yükle ve İşle"
+msgstr ""
+
+msgid "Güvenlik doğrulaması başarısız."
+msgstr ""
+
+msgid "Lütfen bir dosya seçin."
+msgstr ""
+
+msgid "Geçersiz dosya formatı. Lütfen bir CSV dosyası yükleyin."
+msgstr ""
+
+msgid "Dosya okunamadı."
+msgstr ""
+
+msgid "Satır %d: Eksik sütun."
+msgstr ""
+
+msgid "Satır %d: Geçersiz sipariş ID."
+msgstr ""
+
+msgid "Satır %d: Sipariş bulunamadı (ID: %d)."
+msgstr ""
+
+msgid "Toplu yükleme ile kargo bilgisi eklendi."
+msgstr ""
+
+msgid "Satır %d: Hata - %s"
+msgstr ""
+
+msgid "Başarıyla işlenen sipariş sayısı: %d"
+msgstr ""
+
+msgid "Bazı satırlarda hata oluştu:"
+msgstr ""
